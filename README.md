@@ -44,11 +44,7 @@ class FoodItem(models.Model):
 
     def __str__(self):
         return self.name
-
-
-
-
-
+        
 ## OUTPUT
 
 Include the screenshot of your admin page.
