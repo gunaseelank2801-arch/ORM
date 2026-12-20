@@ -44,7 +44,7 @@ class FoodItem(models.Model):
 
     def __str__(self):
         return self.name
-<img wic-9cf496fa6033" />
+
 
 
 
@@ -52,7 +52,8 @@ class FoodItem(models.Model):
 ## OUTPUT
 
 Include the screenshot of your admin page.
-dth="1920" height="1080" alt="admin-output" src="https://github.com/user-attachments/assets/8291a760-0552-4dbc-997
+<img width="1920" height="1080" alt="admin-output" src="https://github.com/user-attachments/assets/c11158c0-706d-4780-b8d8-e1226c572b57" />
+
 
 ## RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
